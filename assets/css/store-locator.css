@@ -1,0 +1,566 @@
+/* ==========================================================================
+   CBDAS Store Locator Styles
+   Prefix: cbdas-sl-
+   Brand color: #411a31
+   ========================================================================== */
+
+/* Layout */
+.cbdas-sl-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 15px 60px;
+}
+
+/* Header */
+.cbdas-sl-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cbdas-sl-page-title {
+    font-size: 32px;
+    color: #411a31;
+    margin-bottom: 10px;
+}
+
+.cbdas-sl-subtitle {
+    font-size: 16px;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Search Autocomplete */
+.cbdas-sl-search-wrap {
+    position: relative;
+    max-width: 500px;
+    margin: 20px auto 20px;
+}
+
+.cbdas-sl-search-input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.cbdas-sl-search-input:focus {
+    border-color: #411a31;
+    box-shadow: 0 0 0 3px rgba(65, 26, 49, 0.1);
+}
+
+.cbdas-sl-search-results {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-top: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.cbdas-sl-search-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.cbdas-sl-search-item:hover,
+.cbdas-sl-search-item.cbdas-sl-search-active {
+    background: #f9f5f8;
+}
+
+.cbdas-sl-search-label {
+    font-size: 14px;
+    color: #333;
+}
+
+.cbdas-sl-search-badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+    margin-left: 12px;
+}
+
+.cbdas-sl-search-badge--state {
+    background: #411a31;
+    color: #fff;
+}
+
+.cbdas-sl-search-badge--city {
+    background: #f0e6ec;
+    color: #411a31;
+}
+
+.cbdas-sl-search-empty {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #888;
+    text-align: center;
+}
+
+/* Breadcrumb */
+.cbdas-sl-breadcrumb {
+    padding: 12px 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.cbdas-sl-breadcrumb a {
+    color: #411a31;
+    text-decoration: none;
+}
+
+.cbdas-sl-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.cbdas-sl-breadcrumb-sep {
+    margin: 0 8px;
+    color: #999;
+}
+
+/* Section Titles */
+.cbdas-sl-section-title {
+    font-size: 24px;
+    color: #411a31;
+    margin-bottom: 20px;
+}
+
+/* States Grid */
+.cbdas-sl-states-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.cbdas-sl-state-card {
+    display: block;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-decoration: none;
+    color: #333;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.cbdas-sl-state-card:hover {
+    border-color: #411a31;
+    box-shadow: 0 2px 8px rgba(65, 26, 49, 0.1);
+}
+
+.cbdas-sl-state-card.cbdas-sl-current {
+    border-color: #411a31;
+    background: #f9f5f8;
+}
+
+.cbdas-sl-state-name {
+    font-size: 16px;
+    margin: 0 0 4px;
+    color: #411a31;
+}
+
+.cbdas-sl-store-count {
+    font-size: 13px;
+    color: #888;
+}
+
+/* Cities Grid */
+.cbdas-sl-cities-section,
+.cbdas-sl-all-states-section {
+    margin-top: 40px;
+}
+
+.cbdas-sl-cities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.cbdas-sl-city-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #333;
+    transition: border-color 0.2s;
+}
+
+.cbdas-sl-city-card:hover {
+    border-color: #411a31;
+}
+
+.cbdas-sl-city-card.cbdas-sl-current {
+    border-color: #411a31;
+    background: #f9f5f8;
+}
+
+.cbdas-sl-city-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Top Section: Map + Store Cards */
+.cbdas-sl-top-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.cbdas-sl-map {
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    background: #e8e8e8;
+}
+
+.cbdas-sl-map-single {
+    height: 350px;
+    margin-bottom: 40px;
+    border: none;
+}
+
+.cbdas-sl-map-section {
+    margin-bottom: 40px;
+}
+
+/* Store Cards */
+.cbdas-sl-store-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.cbdas-sl-store-name {
+    font-size: 16px;
+    margin: 0 0 6px;
+}
+
+.cbdas-sl-store-name a {
+    color: #411a31;
+    text-decoration: none;
+}
+
+.cbdas-sl-store-name a:hover {
+    text-decoration: underline;
+}
+
+.cbdas-sl-store-address,
+.cbdas-sl-store-phone {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+.cbdas-sl-store-phone a {
+    color: #411a31;
+    text-decoration: none;
+}
+
+/* Single Store Header */
+.cbdas-sl-store-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.cbdas-sl-store-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.cbdas-sl-store-title {
+    font-size: 28px;
+    color: #411a31;
+    margin-bottom: 12px;
+}
+
+.cbdas-sl-store-details .cbdas-sl-store-address {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.cbdas-sl-store-details .cbdas-sl-store-phone {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+/* Hours Table */
+.cbdas-sl-store-hours h3 {
+    font-size: 16px;
+    color: #411a31;
+    margin-bottom: 8px;
+}
+
+.cbdas-sl-hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.cbdas-sl-hours-table tr {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cbdas-sl-hours-table td {
+    padding: 6px 0;
+}
+
+.cbdas-sl-hours-day {
+    font-weight: 600;
+    width: 120px;
+    color: #333;
+}
+
+.cbdas-sl-hours-time {
+    color: #555;
+}
+
+.cbdas-sl-open-status {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.cbdas-sl-open {
+    color: #16a34a;
+}
+
+.cbdas-sl-closed {
+    color: #dc2626;
+}
+
+/* Reviews */
+.cbdas-sl-reviews-section {
+    margin-bottom: 40px;
+}
+
+.cbdas-sl-reviews-summary {
+    margin-bottom: 24px;
+}
+
+.cbdas-sl-rating-big {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.cbdas-sl-rating-number {
+    font-size: 36px;
+    font-weight: 700;
+    color: #411a31;
+}
+
+.cbdas-sl-rating-count {
+    font-size: 14px;
+    color: #888;
+}
+
+.cbdas-sl-stars {
+    display: inline-flex;
+    gap: 2px;
+}
+
+.cbdas-sl-star {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.cbdas-sl-star-full {
+    color: #f5a623;
+}
+
+.cbdas-sl-star-half {
+    color: #f5a623;
+    opacity: 0.6;
+}
+
+.cbdas-sl-star-empty {
+    color: #ddd;
+}
+
+.cbdas-sl-reviews-list {
+    display: grid;
+    gap: 16px;
+}
+
+.cbdas-sl-review-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.cbdas-sl-review-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.cbdas-sl-review-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.cbdas-sl-review-author {
+    display: block;
+    font-size: 14px;
+    color: #333;
+}
+
+.cbdas-sl-review-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.cbdas-sl-review-time {
+    color: #888;
+}
+
+.cbdas-sl-review-text {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* FAQ Accordion */
+.cbdas-sl-faq-section {
+    margin-top: 40px;
+}
+
+.cbdas-sl-faq-list {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cbdas-sl-faq-item {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.cbdas-sl-faq-item:last-child {
+    border-bottom: none;
+}
+
+.cbdas-sl-faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 16px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+    line-height: 1.4;
+}
+
+.cbdas-sl-faq-question:hover {
+    background: #f9f9f9;
+}
+
+.cbdas-sl-faq-icon {
+    flex-shrink: 0;
+    transition: transform 0.2s;
+    margin-left: 12px;
+}
+
+.cbdas-sl-faq-item.cbdas-sl-faq-open .cbdas-sl-faq-icon {
+    transform: rotate(180deg);
+}
+
+.cbdas-sl-faq-answer {
+    display: none;
+    padding: 0 20px 16px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.cbdas-sl-faq-item.cbdas-sl-faq-open .cbdas-sl-faq-answer {
+    display: block;
+}
+
+/* No Results */
+.cbdas-sl-no-results {
+    text-align: center;
+    color: #888;
+    font-size: 16px;
+    padding: 40px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cbdas-sl-page-title {
+        font-size: 24px;
+    }
+
+    .cbdas-sl-top-section {
+        grid-template-columns: 1fr;
+    }
+
+    .cbdas-sl-store-header {
+        grid-template-columns: 1fr;
+    }
+
+    .cbdas-sl-map {
+        height: 280px;
+    }
+
+    .cbdas-sl-states-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+
+    .cbdas-sl-search-wrap {
+        max-width: 100%;
+    }
+
+    .cbdas-sl-cities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cbdas-sl-rating-big {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
